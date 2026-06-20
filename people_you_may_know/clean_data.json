@@ -1,0 +1,355 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Amit",
+            "friends": [
+                2,
+                3,
+                7
+            ],
+            "liked_pages": [
+                101,
+                105
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Priya",
+            "friends": [
+                1,
+                4,
+                6
+            ],
+            "liked_pages": [
+                102,
+                106
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Sara",
+            "friends": [
+                8,
+                2
+            ],
+            "liked_pages": [
+                104,
+                107
+            ]
+        },
+        {
+            "id": 5,
+            "name": "Vikram",
+            "friends": [],
+            "liked_pages": [
+                103,
+                108
+            ]
+        },
+        {
+            "id": 6,
+            "name": "Neha",
+            "friends": [
+                2,
+                10
+            ],
+            "liked_pages": []
+        },
+        {
+            "id": 7,
+            "name": "Arjun",
+            "friends": [
+                8,
+                1
+            ],
+            "liked_pages": [
+                105,
+                110
+            ]
+        },
+        {
+            "id": 9,
+            "name": "Karan",
+            "friends": [
+                10,
+                5
+            ],
+            "liked_pages": [
+                108,
+                111
+            ]
+        },
+        {
+            "id": 10,
+            "name": "Meera",
+            "friends": [
+                9,
+                6
+            ],
+            "liked_pages": []
+        },
+        {
+            "id": 11,
+            "name": "Rohit",
+            "friends": [
+                1,
+                12
+            ],
+            "liked_pages": [
+                101,
+                113
+            ]
+        },
+        {
+            "id": 12,
+            "name": "Ananya",
+            "friends": [
+                3,
+                11
+            ],
+            "liked_pages": [
+                103,
+                114
+            ]
+        },
+        {
+            "id": 13,
+            "name": "Suresh",
+            "friends": [
+                14,
+                6
+            ],
+            "liked_pages": [
+                102,
+                115
+            ]
+        },
+        {
+            "id": 15,
+            "name": "Dev",
+            "friends": [
+                16,
+                7
+            ],
+            "liked_pages": [
+                110,
+                117
+            ]
+        },
+        {
+            "id": 16,
+            "name": "Ishaan",
+            "friends": [
+                17,
+                15
+            ],
+            "liked_pages": [
+                105,
+                111
+            ]
+        },
+        {
+            "id": 17,
+            "name": "Kavya",
+            "friends": [
+                16,
+                18
+            ],
+            "liked_pages": [
+                103,
+                109
+            ]
+        },
+        {
+            "id": 18,
+            "name": "Nikhil",
+            "friends": [],
+            "liked_pages": [
+                106,
+                112
+            ]
+        },
+        {
+            "id": 19,
+            "name": "Shreya",
+            "friends": [
+                18,
+                20
+            ],
+            "liked_pages": [
+                101,
+                115
+            ]
+        },
+        {
+            "id": 20,
+            "name": "Aditya",
+            "friends": [
+                19,
+                21
+            ],
+            "liked_pages": []
+        },
+        {
+            "id": 21,
+            "name": "Riya",
+            "friends": [
+                20,
+                22
+            ],
+            "liked_pages": [
+                104,
+                116
+            ]
+        },
+        {
+            "id": 22,
+            "name": "Neha",
+            "friends": [
+                21,
+                23
+            ],
+            "liked_pages": [
+                108,
+                114
+            ]
+        },
+        {
+            "id": 23,
+            "name": "Tanvi",
+            "friends": [
+                24,
+                22
+            ],
+            "liked_pages": [
+                102,
+                117
+            ]
+        },
+        {
+            "id": 25,
+            "name": "Simran",
+            "friends": [
+                24,
+                13
+            ],
+            "liked_pages": [
+                103,
+                106
+            ]
+        },
+        {
+            "id": 26,
+            "name": "Yash",
+            "friends": [
+                27,
+                12
+            ],
+            "liked_pages": []
+        },
+        {
+            "id": 27,
+            "name": "Priya",
+            "friends": [
+                26,
+                28
+            ],
+            "liked_pages": [
+                105,
+                113
+            ]
+        },
+        {
+            "id": 28,
+            "name": "Parth",
+            "friends": [
+                27,
+                29
+            ],
+            "liked_pages": [
+                107,
+                116
+            ]
+        },
+        {
+            "id": 30,
+            "name": "Kunal",
+            "friends": [],
+            "liked_pages": [
+                104,
+                117
+            ]
+        }
+    ],
+    "pages": [
+        {
+            "id": 101,
+            "name": "Python Developers"
+        },
+        {
+            "id": 102,
+            "name": "Data Science Enthusiasts"
+        },
+        {
+            "id": 103,
+            "name": "AI & ML Community"
+        },
+        {
+            "id": 104,
+            "name": "Web Development"
+        },
+        {
+            "id": 105,
+            "name": "Open Source India"
+        },
+        {
+            "id": 106,
+            "name": "Cloud Computing Network"
+        },
+        {
+            "id": 107,
+            "name": "Cybersecurity Professionals"
+        },
+        {
+            "id": 108,
+            "name": "DevOps & SRE"
+        },
+        {
+            "id": 109,
+            "name": "React & Frontend Dev"
+        },
+        {
+            "id": 110,
+            "name": "Blockchain Builders"
+        },
+        {
+            "id": 111,
+            "name": "Mobile App Creators"
+        },
+        {
+            "id": 112,
+            "name": "UX Designers Hub"
+        },
+        {
+            "id": 113,
+            "name": "Database Administrators"
+        },
+        {
+            "id": 114,
+            "name": "Linux & OS Enthusiasts"
+        },
+        {
+            "id": 115,
+            "name": "Startup Founders Network"
+        },
+        {
+            "id": 116,
+            "name": "Java Developers Club"
+        },
+        {
+            "id": 117,
+            "name": "Game Developers India"
+        }
+    ]
+}
